@@ -9,3 +9,7 @@
 
 * [Coleção do Postman](https://github.com/douglasfdev/rent_a_dvd/wiki/Cole%C3%A7%C3%A3o-do-Postman)
 * [Diagrama do Banco de Dados](https://github.com/douglasfdev/rent_a_dvd/wiki/Diagrama-do-Banco-de-Dados)
+
+>
+
+* [Frontend](https://github.com/douglasfdev/DVDFlix/wiki/Frontend)
