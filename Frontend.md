@@ -1,6 +1,6 @@
 # Serviço Frontend
-![Navbar](https://github.com/douglasfdev/DVDFlix/blob/main/assets/home-top.png)
-![Footer](https://github.com/douglasfdev/DVDFlix/blob/main/assets/home-bottom.png)
+![Navbar](https://github.com/douglasfdev/DVDFlix/blob/main/assets/home-nav.png)
+![Footer](https://github.com/douglasfdev/DVDFlix/blob/main/assets/home-footer.png)
 ![Dashboard](https://github.com/douglasfdev/DVDFlix/blob/main/assets/comission-board.png)
 
 ### Tela principal
