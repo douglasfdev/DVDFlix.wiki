@@ -1,4 +1,4 @@
-# Rent a DVD
+# DVDFlix
 
 ## Bem vindo a Documentação do Projeto
 
