@@ -18,19 +18,20 @@ sudo su - ${USER}
 ### Rodar o docker-compose
 *`docker-compose up -d`*
 
-### Rodar o composer
-*`docker-compose exec app composer install`*
+## Aguardar o container da aplicação subir por completo para dar seguimento as dependências
 
-### Gerar uma secret key
-*`docker-compose exec app php artisan key:generate`*
+## Gerar uma secret key
+*`docker-compose exec app sudo php artisan key:generate`*
 
-### Rodar as migrations com as seeds
+## Rodar as migrations com as seeds
 *`docker-compose exec app php artisan migrate:fresh --seed`*
 
 ### Servidor
 Não é necessário executar o comando *`php artisan serve`*, servidor já está com Nginx para expormos a API como serviço web
 Serviço estará rodando na URL local: *`http://localhost:8989/`*
 
+## Documentação API
+[Página de documentação da API](http://localhost:8989/docs/api#/)
 
 ### Filas
 As filas estão sendo implementadas com Redis.
